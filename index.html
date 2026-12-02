@@ -4,401 +4,298 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>No.1 Halal Kitchen | Zabiha Halal Chinese - Jamaica, Queens</title>
+    <meta name="description" content="Authentic Zabiha Halal Chinese food in Jamaica, Queens. Large portions, made fresh to order. Call (718) 217-8888.">
+    <meta name="theme-color" content="#1F0B0B">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5 L92 25 L92 60 Q92 85 50 97 Q8 85 8 60 L8 25 Z' fill='%238B1A1A'/%3E%3Ctext x='50' y='62' text-anchor='middle' fill='%23D4A017' font-size='34' font-family='Arial' font-weight='bold'%3E1%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
-    <style>
-    /* RAMADAN FLYER - Inline styles for reliability */
-    .specials{padding:4rem 1rem;background:linear-gradient(180deg,#1a4d3a 0%,#153d2e 50%,#0f2d22 100%);min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-    .specials .sparkle{position:absolute;width:8px;height:8px;background:#ffd700;border-radius:50%;box-shadow:0 0 10px #ffd700,0 0 20px #ffd700;animation:sparkleAnim 2s ease-in-out infinite}
-    .specials .s1{top:8%;left:6%;animation-delay:0s}.specials .s2{top:12%;right:8%;animation-delay:.4s}.specials .s3{top:35%;left:4%;animation-delay:.8s}.specials .s4{top:55%;right:6%;animation-delay:1.2s}.specials .s5{top:75%;left:8%;animation-delay:1.6s}.specials .s6{top:85%;right:10%;animation-delay:2s}
-    @keyframes sparkleAnim{0%,100%{opacity:.4;transform:scale(.8)}50%{opacity:1;transform:scale(1.3);box-shadow:0 0 15px #ffd700,0 0 30px #ffd700,0 0 45px #ffd700}}
-    .flyer-container{width:100%;max-width:500px;position:relative;z-index:1}
-    .flyer-card{width:100%;border-radius:20px;overflow:hidden;box-shadow:0 25px 80px rgba(0,0,0,.5),0 0 50px rgba(201,162,39,.15)}
-    .gold-frame{background:linear-gradient(135deg,#c9a227 0%,#e8c547 50%,#c9a227 100%);padding:6px;border-radius:20px;position:relative}
-    .gold-frame .corner{position:absolute;width:40px;height:40px;border:3px solid #8b6914;z-index:10}
-    .gold-frame .corner.tl{top:12px;left:12px;border-right:none;border-bottom:none;border-radius:8px 0 0 0}
-    .gold-frame .corner.tr{top:12px;right:12px;border-left:none;border-bottom:none;border-radius:0 8px 0 0}
-    .gold-frame .corner.bl{bottom:12px;left:12px;border-right:none;border-top:none;border-radius:0 0 0 8px}
-    .gold-frame .corner.br{bottom:12px;right:12px;border-left:none;border-top:none;border-radius:0 0 8px 0}
-    .flyer-header{background:linear-gradient(180deg,#1a4d3a 0%,#236b4e 100%);padding:1rem 1.5rem .5rem;display:flex;justify-content:center;align-items:center;gap:.75rem;border-radius:14px 14px 0 0}
-    .flyer-header .header-stars{font-size:1rem;animation:starPulse 1.5s ease-in-out infinite}
-    @keyframes starPulse{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.2)}}
-    .flyer-header .mubarak-text{color:#ff6b6b;font-size:1.1rem;font-weight:600;margin:0}
-    .header-main{background:linear-gradient(180deg,#236b4e 0%,#1a4d3a 100%);padding:.75rem 1.5rem 1.5rem;display:flex;justify-content:center;align-items:center;gap:1.5rem}
-    .header-main .moon-icon{font-size:2rem;animation:moonFloat 3s ease-in-out infinite}
-    .header-main .moon-icon.right{animation-delay:1.5s}
-    @keyframes moonFloat{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-6px) rotate(5deg)}}
-    .header-center{text-align:center;color:#fff}
-    .header-center .arabic-text{font-size:1.3rem;color:#ffd700;margin:0 0 .25rem 0}
-    .header-center .ramadan-title{font-size:2rem;font-family:'Playfair Display',Georgia,serif;margin:0 0 .25rem 0;font-weight:700;text-shadow:0 2px 8px rgba(0,0,0,.3)}
-    .header-center .date-text{font-size:.95rem;margin:0;opacity:.9}
-    .flyer-content{background:linear-gradient(180deg,#faf7f0 0%,#f5f1e8 100%);padding:1.75rem 1.5rem 2rem;border-radius:0 0 14px 14px}
-    .promo-box{text-align:left;margin-bottom:1.25rem;padding-bottom:1.25rem;border-bottom:2px dashed #c9a227}
-    .promo-box .switch-text{font-size:1rem;color:#1a4d3a;margin:0 0 .5rem 0;font-weight:500}
-    .promo-box .skip-biryani,.promo-box .try-chinese{font-size:1.5rem;font-family:'Playfair Display',Georgia,serif;color:#1a1a1a;margin:0;font-weight:700;line-height:1.3}
-    .promo-box .try-chinese{color:#8B0000;margin-bottom:.5rem}
-    .promo-box .blessed-text{font-size:.95rem;color:#555;margin:0}
-    .ornament-divider{display:flex;align-items:center;justify-content:center;gap:.75rem;margin:1rem 0}
-    .ornament-divider .line{flex:1;height:1px;background:linear-gradient(90deg,transparent,#c9a227,transparent)}
-    .ornament-divider .diamond{color:#c9a227;font-size:1rem}
-    .iftar-box{text-align:center}
-    .iftar-box .iftar-title{font-size:1.5rem;font-family:'Playfair Display',Georgia,serif;color:#8B0000;margin:0 0 .75rem 0;font-weight:700}
-    .iftar-box .iftar-title span{display:inline-block;animation:flameFlicker .5s ease-in-out infinite alternate}
-    @keyframes flameFlicker{0%{transform:scale(1) rotate(-3deg)}100%{transform:scale(1.1) rotate(3deg)}}
-    .iftar-box .choose-text{font-size:1rem;color:#c9a227;font-weight:600;margin:0 0 .75rem 0}
-    .iftar-box .entree-options{font-size:.95rem;color:#333;margin:0 0 1rem 0;line-height:1.5;text-align:left;padding-left:.5rem}
-    .iftar-box .entree-options em{color:#1a4d3a;font-style:italic}
-    .iftar-box .check{color:#1a4d3a;font-weight:700;margin-right:.25rem}
-    .iftar-box .includes{text-align:left;margin-bottom:1rem;padding-left:.5rem}
-    .iftar-box .includes p{font-size:.95rem;color:#333;margin:.4rem 0}
-    .price-divider{display:flex;align-items:center;justify-content:center;gap:.75rem;margin:1rem 0 .5rem}
-    .price-divider .line{width:60px;height:1px;background:#c9a227}
-    .price-divider .only-text{font-size:.9rem;color:#666}
-    .iftar-box .price-tag{font-size:3.5rem;font-family:'Playfair Display',Georgia,serif;font-weight:700;color:#1a4d3a;margin:0;line-height:1;animation:priceBounce 2s ease-in-out infinite}
-    @keyframes priceBounce{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
-    .iftar-box .soul-text{font-size:.95rem;color:#666;font-style:italic;margin:.75rem 0 1rem}
-    .hadith-box{background:linear-gradient(135deg,#edeae3,#e5e1d8);border-radius:12px;padding:1rem 1.25rem;margin-bottom:1.5rem;text-align:center}
-    .hadith-box .hadith-text{font-size:.95rem;font-style:italic;color:#444;margin:0 0 .5rem 0;line-height:1.5}
-    .hadith-box .hadith-source{font-size:.85rem;color:#1a4d3a;font-weight:600;margin:0}
-    .order-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:linear-gradient(180deg,#a52a2a 0%,#8B0000 100%);color:#fff;padding:1rem 2rem;border-radius:50px;font-size:1.1rem;font-weight:600;text-decoration:none;box-shadow:0 8px 25px rgba(139,0,0,.4);transition:all .3s;animation:btnPulse 2s ease-in-out infinite}
-    .order-btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(139,0,0,.5)}
-    @keyframes btnPulse{0%,100%{box-shadow:0 8px 25px rgba(139,0,0,.4)}50%{box-shadow:0 8px 35px rgba(139,0,0,.6),0 0 15px rgba(139,0,0,.3)}}
-    .order-btn .phone-icon{font-size:1.2rem}
-    </style>
 </head>
 <body>
+    <!-- Icon sprite -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+            <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+            <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+            <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4.1 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3.3.4 1.3 1.4 2.3 2.5 2.8z"/></symbol>
+            <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M20 12a8 8 0 0 1-16 0"/><path d="M8 4c0 1.5 1 1.5 1 3M12 4c0 1.5 1 1.5 1 3M16 4c0 1.5 1 1.5 1 3"/></symbol>
+            <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></symbol>
+            <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+            <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+            <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+            <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+            <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol>
+            <symbol id="logo" viewBox="0 0 100 100">
+                <path d="M50 5 L92 25 L92 60 Q92 85 50 97 Q8 85 8 60 L8 25 Z" fill="#7A1616"/>
+                <path d="M50 10 L87 28 L87 58 Q87 80 50 91 Q13 80 13 58 L13 28 Z" fill="#9B2020"/>
+                <text x="50" y="52" text-anchor="middle" fill="#D9A82B" font-size="28" font-family="Arial" font-weight="bold">حلال</text>
+                <rect x="10" y="62" width="80" height="18" rx="2" fill="#D9A82B"/>
+                <text x="50" y="75" text-anchor="middle" fill="#4A1010" font-size="9" font-family="Arial Black, Arial" font-weight="bold">HALAL KITCHEN</text>
+            </symbol>
+        </defs>
+    </svg>
+
     <nav id="navbar">
         <div class="nav-container">
-            <a href="#home" class="logo">
-                <div class="logo-icon">
-                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M50 5 L92 25 L92 60 Q92 85 50 97 Q8 85 8 60 L8 25 Z" fill="#8B1A1A"/>
-                        <path d="M50 10 L87 28 L87 58 Q87 80 50 91 Q13 80 13 58 L13 28 Z" fill="#A52A2A"/>
-                        <text x="50" y="52" text-anchor="middle" fill="#D4A017" font-size="28" font-family="Arial" font-weight="bold">حلال</text>
-                        <rect x="10" y="62" width="80" height="18" rx="2" fill="#D4A017"/>
-                        <text x="50" y="75" text-anchor="middle" fill="#5C1515" font-size="9" font-family="Arial Black" font-weight="bold">HALAL KITCHEN</text>
-                    </svg>
-                </div>
-                <div class="logo-text"><span class="red">NO.1</span> HALAL KITCHEN</div>
+            <a href="#home" class="logo" aria-label="No.1 Halal Kitchen home">
+                <svg class="logo-icon"><use href="#logo"/></svg>
+                <span class="logo-text"><span class="accent">No.1</span> Halal Kitchen</span>
             </a>
             <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#specials">Specials</a></li>
                 <li><a href="#menu">Menu</a></li>
                 <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="tel:7182178888" class="nav-phone">📞 (718) 217-8888</a></li>
+                <li><a href="#contact">Visit</a></li>
+                <li><a href="tel:7182178888" class="nav-phone"><svg class="i"><use href="#i-phone"/></svg>(718) 217-8888</a></li>
             </ul>
-            <div class="mobile-menu" id="mobileMenu"><span></span><span></span><span></span></div>
+            <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu" aria-controls="navLinks"><span></span><span></span><span></span></button>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <div class="hero-logo">
-                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M100 8 L185 45 L185 120 Q185 175 100 195 Q15 175 15 120 L15 45 Z" fill="#5C1515"/>
-                    <path d="M100 15 L178 48 L178 118 Q178 168 100 186 Q22 168 22 118 L22 48 Z" fill="#7B1A1A"/>
-                    <path d="M100 22 L170 52 L170 115 Q170 160 100 177 Q30 160 30 115 L30 52 Z" fill="#8B1A1A"/>
-                    <text x="100" y="95" text-anchor="middle" fill="#D4A017" font-size="50" font-family="Arial, sans-serif" font-weight="bold">حلال</text>
-                    <path d="M15 125 L185 125 L195 145 L185 165 L15 165 L5 145 Z" fill="#B8860B"/>
-                    <path d="M20 128 L180 128 L188 145 L180 162 L20 162 L12 145 Z" fill="#D4A017"/>
-                    <text x="100" y="151" text-anchor="middle" fill="#5C1515" font-size="18" font-family="Arial Black, sans-serif" font-weight="bold">HALAL KITCHEN</text>
-                </svg>
-            </div>
-            
-            <div class="hero-badges">
-                <span class="badge halal">☪️ Zabiha Halal Certified</span>
-                <span class="badge bengali">একটি বাংলাদেশী প্রতিষ্ঠান</span>
-            </div>
-            <h1><span class="gold">NO.1</span> HALAL KITCHEN</h1>
-            <p class="tagline">Authentic Halal Chinese Cuisine in Jamaica, Queens</p>
-            <p class="desc">Serving the community with delicious, freshly prepared Zabiha Halal Chinese food. Large portions, friendly service, and flavors you'll love.</p>
-            <div class="hero-buttons">
-                <a href="#menu" class="btn btn-gold">View Menu</a>
-                <a href="tel:7182178888" class="btn btn-light">Call to Order</a>
-            </div>
-            <div class="phones">
-                <a href="tel:7182178888">(718) 217-8888</a> | <a href="tel:7182179233">(718) 217-9233</a>
-            </div>
-            
-            <!-- Halal Certification Logos - Under Phone Numbers -->
-            <div class="hero-certifications">
-                <!-- Zabiha Halal Green Mosque Logo -->
-                <div class="cert-logo zabiha">
-                    <svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M10 140 L10 50 Q10 20 60 5 Q110 20 110 50 L110 140 Z" fill="#1B5E20"/>
-                        <path d="M20 140 L20 60 Q20 35 60 20 Q100 35 100 60 L100 140 Z" fill="#2E7D32"/>
-                        <text x="60" y="55" text-anchor="middle" fill="#D4A017" font-size="16" font-family="Arial" font-weight="bold">حلال طيب</text>
-                        <text x="60" y="90" text-anchor="middle" fill="#D4A017" font-size="22" font-family="Georgia, serif" font-weight="bold">Zabiha</text>
-                        <text x="60" y="115" text-anchor="middle" fill="#D4A017" font-size="22" font-family="Georgia, serif" font-weight="bold">Halal</text>
-                    </svg>
+    <!-- Hero -->
+    <header class="hero" id="home">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badges">
+                    <span class="badge halal"><svg class="i"><use href="#i-shield"/></svg>Zabiha Halal Certified</span>
+                    <span class="badge bengali">একটি বাংলাদেশী প্রতিষ্ঠান</span>
                 </div>
-                
-                <!-- Chinese Halal 清真 Circular Logo -->
-                <div class="cert-logo chinese">
-                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                        <ellipse cx="50" cy="50" rx="48" ry="45" fill="none" stroke="#1B5E20" stroke-width="3"/>
-                        <ellipse cx="50" cy="50" rx="42" ry="40" fill="none" stroke="#1B5E20" stroke-width="1"/>
-                        <text x="50" y="42" text-anchor="middle" fill="#1B5E20" font-size="24" font-family="Arial" font-weight="bold">حلال</text>
-                        <text x="50" y="72" text-anchor="middle" fill="#1B5E20" font-size="20" font-family="Arial" font-weight="bold">清真</text>
-                    </svg>
+                <h1>Halal Chinese,<br><em>done right.</em></h1>
+                <p class="desc">Freshly wok-fired, 100% Zabiha Halal Chinese food in Jamaica, Queens. Big portions, friendly faces, flavors you'll come back for.</p>
+                <div class="hero-buttons">
+                    <a href="tel:7182178888" class="btn btn-gold"><svg class="i"><use href="#i-phone"/></svg>Call to Order</a>
+                    <a href="#menu" class="btn btn-ghost">View Menu<svg class="i"><use href="#i-arrow"/></svg></a>
+                </div>
+                <dl class="hero-meta">
+                    <div><dt>Call</dt><dd><a href="tel:7182178888">(718) 217-8888</a> · <a href="tel:7182179233">(718) 217-9233</a></dd></div>
+                    <div><dt>Find us</dt><dd>187-14 Hillside Ave, Jamaica NY</dd></div>
+                </dl>
+                <div class="hero-certifications" aria-label="Halal certifications">
+                    <div class="cert-logo zabiha">
+                        <svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 140 L10 50 Q10 20 60 5 Q110 20 110 50 L110 140 Z" fill="#1B5E20"/>
+                            <path d="M20 140 L20 60 Q20 35 60 20 Q100 35 100 60 L100 140 Z" fill="#2E7D32"/>
+                            <text x="60" y="55" text-anchor="middle" fill="#D4A017" font-size="16" font-family="Arial" font-weight="bold">حلال طيب</text>
+                            <text x="60" y="90" text-anchor="middle" fill="#D4A017" font-size="22" font-family="Georgia, serif" font-weight="bold">Zabiha</text>
+                            <text x="60" y="115" text-anchor="middle" fill="#D4A017" font-size="22" font-family="Georgia, serif" font-weight="bold">Halal</text>
+                        </svg>
+                    </div>
+                    <div class="cert-logo chinese">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="50" cy="50" rx="48" ry="45" fill="none" stroke="#1B5E20" stroke-width="3"/>
+                            <ellipse cx="50" cy="50" rx="42" ry="40" fill="none" stroke="#1B5E20" stroke-width="1"/>
+                            <text x="50" y="42" text-anchor="middle" fill="#1B5E20" font-size="24" font-family="Arial" font-weight="bold">حلال</text>
+                            <text x="50" y="72" text-anchor="middle" fill="#1B5E20" font-size="20" font-family="Arial" font-weight="bold">清真</text>
+                        </svg>
+                    </div>
                 </div>
             </div>
-        </div>
-        
-        <div class="hero-video">
-            <video autoplay muted loop playsinline>
-                <source src="images/video.mp4" type="video/mp4">
-            </video>
-        </div>
-    </section>
 
-    <section class="trust-banner">
-        <div class="trust-item"><span>☪️</span> Zabiha Halal</div>
-        <div class="trust-item"><span>🇧🇩</span> Bangladeshi Est.</div>
-        <div class="trust-item"><span>📍</span> Jamaica, Queens</div>
-        <div class="trust-item"><span>⭐</span> 5-Star Service</div>
+            <div class="hero-video">
+                <video autoplay muted loop playsinline poster="images/general-tso.png">
+                    <source src="images/video.mp4" type="video/mp4">
+                </video>
+                <div class="hero-video-tag"><span class="live-dot"></span>Fresh from our wok</div>
+            </div>
+        </div>
+    </header>
+
+    <section class="trust-banner" aria-label="Highlights">
+        <div class="trust-item"><svg class="i"><use href="#i-shield"/></svg>Zabiha Halal</div>
+        <div class="trust-item"><svg class="i"><use href="#i-heart"/></svg>Bangladeshi owned</div>
+        <div class="trust-item"><svg class="i"><use href="#i-pin"/></svg>Jamaica, Queens</div>
+        <div class="trust-item"><svg class="i"><use href="#i-star"/></svg>5-star service</div>
     </section>
 
     <section class="about" id="about">
         <div class="about-image">
-            <img src="images/storefront.png" alt="Storefront">
-            <div class="about-badge">☪️<br>Zabiha<br>Halal</div>
+            <img src="images/storefront.png" alt="No.1 Halal Kitchen storefront on Hillside Avenue" loading="lazy">
+            <div class="about-badge"><svg class="i"><use href="#i-shield"/></svg><span>100%<br>Zabiha Halal</span></div>
         </div>
         <div class="about-content">
-            <span class="section-tag">About Us</span>
-            <h2>A Bangladeshi Establishment <span class="red">Serving Queens</span></h2>
+            <span class="section-tag">About us</span>
+            <h2>A Bangladeshi kitchen, <em>serving Queens.</em></h2>
             <p class="bengali">একটি বাংলাদেশী প্রতিষ্ঠান</p>
-            <p>Welcome to No.1 Halal Kitchen, your trusted source for authentic Zabiha Halal Chinese cuisine in Jamaica, Queens.</p>
+            <p class="lead">Welcome to No.1 Halal Kitchen — your trusted spot for authentic Zabiha Halal Chinese cuisine on Hillside Avenue. Every dish is cooked to order, generously portioned, and made with meat you can trust.</p>
             <div class="features">
-                <div class="feature"><span>☪️</span><div><strong>Zabiha Halal</strong><br>Certified meat</div></div>
-                <div class="feature"><span>👨‍🍳</span><div><strong>Fresh Daily</strong><br>Made to order</div></div>
-                <div class="feature"><span>📦</span><div><strong>Large Portions</strong><br>Great value</div></div>
-                <div class="feature"><span>😊</span><div><strong>Friendly</strong><br>Family owned</div></div>
+                <div class="feature"><span class="feature-icon"><svg class="i"><use href="#i-shield"/></svg></span><div><strong>Zabiha Halal</strong>Certified meat, always</div></div>
+                <div class="feature"><span class="feature-icon"><svg class="i"><use href="#i-flame"/></svg></span><div><strong>Fresh daily</strong>Wok-fired to order</div></div>
+                <div class="feature"><span class="feature-icon"><svg class="i"><use href="#i-bowl"/></svg></span><div><strong>Large portions</strong>Real value per plate</div></div>
+                <div class="feature"><span class="feature-icon"><svg class="i"><use href="#i-heart"/></svg></span><div><strong>Family owned</strong>Friendly, local service</div></div>
             </div>
         </div>
     </section>
 
     <section class="specials" id="specials">
-        <div class="flyer-container">
-            <!-- Sparkles -->
-            <div class="sparkle s1"></div>
-            <div class="sparkle s2"></div>
-            <div class="sparkle s3"></div>
-            <div class="sparkle s4"></div>
-            <div class="sparkle s5"></div>
-            <div class="sparkle s6"></div>
-            
-            <!-- Main Card -->
-            <div class="flyer-card">
-                <!-- Gold Border Frame -->
-                <div class="gold-frame">
-                    <!-- Corner Decorations -->
-                    <div class="corner tl"></div>
-                    <div class="corner tr"></div>
-                    <div class="corner bl"></div>
-                    <div class="corner br"></div>
-                    
-                    <!-- Green Header -->
-                    <div class="flyer-header">
-                        <div class="header-stars">✨</div>
-                        <p class="mubarak-text">Ramadan Mubarak!</p>
-                        <div class="header-stars">✨</div>
-                    </div>
-                    <div class="header-main">
-                        <div class="moon-icon left">🌙</div>
-                        <div class="header-center">
-                            <p class="arabic-text">رمضان كريم</p>
-                            <h2 class="ramadan-title">Ramadan 2026</h2>
-                            <p class="date-text">February 18 - March 19, 2026</p>
-                        </div>
-                        <div class="moon-icon right">🌙</div>
-                    </div>
-                    
-                    <!-- Cream Content Area -->
-                    <div class="flyer-content">
-                        <!-- Promo Section -->
-                        <div class="promo-box">
-                            <p class="switch-text">This Ramadan, Switch It Up!</p>
-                            <h3 class="skip-biryani">Skip the Biryani.</h3>
-                            <h3 class="try-chinese">Try Halal Chinese Iftar.</h3>
-                            <p class="blessed-text">Same blessed meal. Bold new flavors. 100% Zabiha Halal.</p>
-                        </div>
-                        
-                        <!-- Decorative Divider -->
-                        <div class="ornament-divider">
-                            <span class="line"></span>
-                            <span class="diamond">✦</span>
-                            <span class="line"></span>
-                        </div>
-                        
-                        <!-- Iftar Box Section -->
-                        <div class="iftar-box">
-                            <h3 class="iftar-title"><span>🔥</span> Iftar Box <span>🔥</span></h3>
-                            
-                            <p class="choose-text">✨ Choose Your Entrée ✨</p>
-                            
-                            <p class="entree-options">
-                                <span class="check">✓</span> 2 pc Chicken Wings <em>or</em> Chicken w/ Broccoli <em>or</em> General Tso's Chicken
-                            </p>
-                            
-                            <div class="includes">
-                                <p><span class="check">✓</span> 2 pcs Vegetable Spring Rolls</p>
-                                <p><span class="check">✓</span> House Fried Rice <em>or</em> Steamed White Rice</p>
-                                <p><span class="check">✓</span> Dates (3 pcs)</p>
-                            </div>
-                            
-                            <!-- Price Divider -->
-                            <div class="price-divider">
-                                <span class="line"></span>
-                                <span class="only-text">Only</span>
-                                <span class="line"></span>
-                            </div>
-                            
-                            <div class="price-tag">$6.99</div>
-                            
-                            <p class="soul-text">Feed your soul. Treat your tastebuds.</p>
-                            
-                            <!-- Hadith Quote -->
-                            <div class="hadith-box">
-                                <p class="hadith-text">"Eat together and do not eat separately, for the blessing is in being together."</p>
-                                <p class="hadith-source">— Sunan Ibn Majah 3287</p>
-                            </div>
-                            
-                            <!-- CTA Button -->
-                            <a href="tel:7182178888" class="order-btn">
-                                <span class="phone-icon">📞</span> Order Your Iftar Box
-                            </a>
-                        </div>
-                    </div>
+        <div class="special-card">
+            <div class="special-intro">
+                <p class="special-eyebrow"><svg class="i"><use href="#i-moon"/></svg>Ramadan Mubarak</p>
+                <p class="arabic-text" lang="ar">رمضان كريم</p>
+                <h2>Ramadan 2026</h2>
+                <p class="date-text">February 18 – March 19, 2026</p>
+                <div class="promo">
+                    <p class="switch-text">This Ramadan, switch it up.</p>
+                    <p class="promo-line">Skip the Biryani.<br><em>Try Halal Chinese Iftar.</em></p>
+                    <p class="blessed-text">Same blessed meal. Bold new flavors. 100% Zabiha Halal.</p>
                 </div>
+                <blockquote class="hadith">
+                    <p>“Eat together and do not eat separately, for the blessing is in being together.”</p>
+                    <cite>— Sunan Ibn Majah 3287</cite>
+                </blockquote>
+            </div>
+            <div class="special-box">
+                <div class="special-box-head">
+                    <span class="section-tag">Iftar Box</span>
+                    <div class="price-tag"><span class="only">only</span>$6.99</div>
+                </div>
+                <h3>Choose your entrée</h3>
+                <div class="entree-chips">
+                    <span>2 pc Chicken Wings</span>
+                    <span>Chicken w/ Broccoli</span>
+                    <span>General Tso's Chicken</span>
+                </div>
+                <h3>Every box includes</h3>
+                <ul class="includes">
+                    <li><svg class="i"><use href="#i-check"/></svg><span>2 pcs Vegetable Spring Rolls</span></li>
+                    <li><svg class="i"><use href="#i-check"/></svg><span>House Fried Rice <em>or</em> Steamed White Rice</span></li>
+                    <li><svg class="i"><use href="#i-check"/></svg><span>Dates (3 pcs)</span></li>
+                </ul>
+                <p class="soul-text">Feed your soul. Treat your tastebuds.</p>
+                <a href="tel:7182178888" class="btn btn-primary btn-block"><svg class="i"><use href="#i-phone"/></svg>Order your Iftar Box</a>
             </div>
         </div>
     </section>
 
     <section class="gallery" id="gallery">
         <div class="section-header">
-            <span class="section-tag">Our Food</span>
-            <h2>Fresh From Our Kitchen</h2>
+            <span class="section-tag">Our food</span>
+            <h2>Fresh from our kitchen</h2>
         </div>
         <div class="slideshow-container">
             <div class="slideshow">
-                <div class="slide active"><img src="images/general-tso.png" alt="General Tso"><div class="caption"><h3>General Tso's Chicken</h3></div></div>
-                <div class="slide"><img src="images/shrimp-broccoli.png" alt="Shrimp"><div class="caption"><h3>Shrimp with Broccoli</h3></div></div>
-                <div class="slide"><img src="images/beef-broccoli.png" alt="Beef"><div class="caption"><h3>Beef with Broccoli</h3></div></div>
-                <div class="slide"><img src="images/noodle-soup.png" alt="Soup"><div class="caption"><h3>Wonton Soup</h3></div></div>
-                <div class="slide"><img src="images/feast-spread.png" alt="Feast"><div class="caption"><h3>Family Meals</h3></div></div>
-                <div class="slide"><img src="images/dining-spread.png" alt="Spread"><div class="caption"><h3>Endless Variety</h3></div></div>
+                <div class="slide active"><img src="images/general-tso.png" alt="General Tso's Chicken"><div class="caption"><h3>General Tso's Chicken</h3></div></div>
+                <div class="slide"><img src="images/shrimp-broccoli.png" alt="Shrimp with Broccoli" loading="lazy"><div class="caption"><h3>Shrimp with Broccoli</h3></div></div>
+                <div class="slide"><img src="images/beef-broccoli.png" alt="Beef with Broccoli" loading="lazy"><div class="caption"><h3>Beef with Broccoli</h3></div></div>
+                <div class="slide"><img src="images/noodle-soup.png" alt="Wonton Soup" loading="lazy"><div class="caption"><h3>Wonton Soup</h3></div></div>
+                <div class="slide"><img src="images/feast-spread.png" alt="Family meal spread" loading="lazy"><div class="caption"><h3>Family Meals</h3></div></div>
+                <div class="slide"><img src="images/dining-spread.png" alt="Dining spread" loading="lazy"><div class="caption"><h3>Endless Variety</h3></div></div>
             </div>
-            <button class="slide-btn prev">‹</button>
-            <button class="slide-btn next">›</button>
+            <button class="slide-btn prev" aria-label="Previous photo"><svg class="i"><use href="#i-left"/></svg></button>
+            <button class="slide-btn next" aria-label="Next photo"><svg class="i"><use href="#i-right"/></svg></button>
         </div>
         <div class="dots"></div>
     </section>
 
-    <!-- Menu Section with Dark Red Background -->
     <section class="menu" id="menu">
         <div class="section-header light">
-            <span class="section-tag dark">OUR MENU</span>
+            <span class="section-tag">Our menu</span>
             <h2>Zabiha Halal Chinese</h2>
-            <p>Fresh, delicious, and certified halal</p>
+            <p>Most dishes come in Small / Large. Prices may vary — call to confirm.</p>
         </div>
-        <div class="menu-tabs">
-            <button class="menu-tab active" data-cat="popular">🌟 Popular</button>
-            <button class="menu-tab" data-cat="fast_food">🍗 Fast Food</button>
-            <button class="menu-tab" data-cat="appetizers">🥟 Appetizers</button>
-            <button class="menu-tab" data-cat="soups">🍲 Soups</button>
-            <button class="menu-tab" data-cat="fried_rice">🍚 Fried Rice</button>
-            <button class="menu-tab" data-cat="chow_mein">🥡 Chow Mein</button>
-            <button class="menu-tab" data-cat="lo_mein">🍜 Lo Mein</button>
-            <button class="menu-tab" data-cat="mei_fun">🍝 Mei Fun</button>
-            <button class="menu-tab" data-cat="chicken">🐔 Chicken</button>
-            <button class="menu-tab" data-cat="beef">🥩 Beef</button>
-            <button class="menu-tab" data-cat="seafood">🦐 Seafood</button>
-            <button class="menu-tab" data-cat="sweet_sour">🍯 Sweet & Sour</button>
-            <button class="menu-tab" data-cat="chefs_special">👨‍🍳 Chef's Special</button>
-            <button class="menu-tab" data-cat="egg_foo_young">🥚 Egg Foo Young</button>
-            <button class="menu-tab" data-cat="combo_plates">🍱 Combo Plates</button>
-            <button class="menu-tab" data-cat="diet_menu">🥗 Diet Menu</button>
+        <div class="menu-tabs" role="tablist">
+            <button class="menu-tab active" data-cat="popular">Popular</button>
+            <button class="menu-tab" data-cat="fast_food">Fast Food</button>
+            <button class="menu-tab" data-cat="appetizers">Appetizers</button>
+            <button class="menu-tab" data-cat="soups">Soups</button>
+            <button class="menu-tab" data-cat="fried_rice">Fried Rice</button>
+            <button class="menu-tab" data-cat="chow_mein">Chow Mein</button>
+            <button class="menu-tab" data-cat="lo_mein">Lo Mein</button>
+            <button class="menu-tab" data-cat="mei_fun">Mei Fun</button>
+            <button class="menu-tab" data-cat="chicken">Chicken</button>
+            <button class="menu-tab" data-cat="beef">Beef</button>
+            <button class="menu-tab" data-cat="seafood">Seafood</button>
+            <button class="menu-tab" data-cat="sweet_sour">Sweet &amp; Sour</button>
+            <button class="menu-tab" data-cat="chefs_special">Chef's Special</button>
+            <button class="menu-tab" data-cat="egg_foo_young">Egg Foo Young</button>
+            <button class="menu-tab" data-cat="combo_plates">Combo Plates</button>
+            <button class="menu-tab" data-cat="diet_menu">Diet Menu</button>
         </div>
         <div class="menu-grid" id="menuGrid"></div>
         <div class="menu-cta">
-            <p>📞 Call us for orders and special requests!</p>
+            <div>
+                <strong>Ready to order?</strong>
+                <p>Call us for pickup orders and special requests.</p>
+            </div>
             <div class="cta-buttons">
-                <a href="tel:7182178888" class="btn btn-primary">(718) 217-8888</a>
-                <a href="tel:7182179233" class="btn btn-outline">(718) 217-9233</a>
+                <a href="tel:7182178888" class="btn btn-gold"><svg class="i"><use href="#i-phone"/></svg>(718) 217-8888</a>
+                <a href="tel:7182179233" class="btn btn-ghost">(718) 217-9233</a>
             </div>
         </div>
     </section>
 
     <section class="reviews" id="reviews">
-        <div class="section-header light">
+        <div class="section-header">
             <span class="section-tag">Reviews</span>
-            <h2>What Customers Say</h2>
+            <h2>What our customers say</h2>
         </div>
         <div class="reviews-grid">
-            <div class="review"><div class="stars">★★★★★</div><p>"Delicious food for iftar! Large portions, especially great during Ramadan!"</p><div class="author"><span class="avatar">A</span><strong>Abeda K.</strong></div></div>
-            <div class="review"><div class="stars">★★★★★</div><p>"Super fresh, tasty, huge portions. Best halal chinese in the neighborhood!"</p><div class="author"><span class="avatar">A</span><strong>Aneela R.</strong></div></div>
-            <div class="review"><div class="stars">★★★★★</div><p>"Great meal! Friendly owner and filling food. Can't go wrong!"</p><div class="author"><span class="avatar">G</span><strong>Guest</strong></div></div>
-            <div class="review"><div class="stars">★★★★★</div><p>"Fresh, delicious, authentic chinese. Clean place, great experience!"</p><div class="author"><span class="avatar">M</span><strong>Mehrin C.</strong></div></div>
+            <figure class="review"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Delicious food for iftar! Large portions, especially great during Ramadan!”</blockquote><figcaption><span class="avatar">A</span>Abeda K.</figcaption></figure>
+            <figure class="review"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Super fresh, tasty, huge portions. Best halal chinese in the neighborhood!”</blockquote><figcaption><span class="avatar">A</span>Aneela R.</figcaption></figure>
+            <figure class="review"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Great meal! Friendly owner and filling food. Can't go wrong!”</blockquote><figcaption><span class="avatar">G</span>Guest</figcaption></figure>
+            <figure class="review"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Fresh, delicious, authentic chinese. Clean place, great experience!”</blockquote><figcaption><span class="avatar">M</span>Mehrin C.</figcaption></figure>
         </div>
     </section>
 
     <section class="contact" id="contact">
         <div class="contact-info">
-            <span class="section-tag">Visit Us</span>
-            <h2>Contact & Hours</h2>
+            <span class="section-tag">Visit us</span>
+            <h2>Contact &amp; hours</h2>
             <p class="bengali">একটি বাংলাদেশী প্রতিষ্ঠান</p>
             <div class="contact-details">
-                <div class="item"><span class="icon">📍</span><div><strong>Address</strong><br>187-14 Hillside Avenue<br>Jamaica, NY 11432</div></div>
-                <div class="item"><span class="icon">📞</span><div><strong>Phone</strong><br><a href="tel:7182178888">(718) 217-8888</a><br><a href="tel:7182179233">(718) 217-9233</a></div></div>
-                <div class="item"><span class="icon">🕐</span><div><strong>Hours</strong><br>Mon-Thu: 11AM-10:30PM<br>Fri-Sat: 11AM-11PM<br>Sun: 12PM-10:30PM</div></div>
+                <div class="item"><span class="icon"><svg class="i"><use href="#i-pin"/></svg></span><div><strong>Address</strong>187-14 Hillside Avenue<br>Jamaica, NY 11432<br><a href="https://maps.google.com/?q=187-14+Hillside+Ave,+Jamaica,+NY+11432" target="_blank" rel="noopener">Get directions →</a></div></div>
+                <div class="item"><span class="icon"><svg class="i"><use href="#i-phone"/></svg></span><div><strong>Phone</strong><a href="tel:7182178888">(718) 217-8888</a><br><a href="tel:7182179233">(718) 217-9233</a></div></div>
+                <div class="item"><span class="icon"><svg class="i"><use href="#i-clock"/></svg></span><div><strong>Hours</strong>
+                    <table class="hours">
+                        <tr><td>Mon – Thu</td><td>11 AM – 10:30 PM</td></tr>
+                        <tr><td>Fri – Sat</td><td>11 AM – 11 PM</td></tr>
+                        <tr><td>Sun</td><td>12 PM – 10:30 PM</td></tr>
+                    </table>
+                </div></div>
             </div>
             <form class="contact-form" id="contactForm">
-                <h3>Send a Message</h3>
-                <div class="row"><input name="name" placeholder="Name" required><input name="email" type="email" placeholder="Email" required></div>
-                <input name="phone" placeholder="Phone (optional)">
-                <textarea name="message" placeholder="Message..." required></textarea>
-                <button type="submit" class="btn btn-primary">Send Message</button>
+                <h3>Send a message</h3>
+                <div class="row">
+                    <label><span>Name</span><input name="name" autocomplete="name" required></label>
+                    <label><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+                </div>
+                <label><span>Phone <small>(optional)</small></span><input name="phone" type="tel" autocomplete="tel"></label>
+                <label><span>Message</span><textarea name="message" required></textarea></label>
+                <button type="submit" class="btn btn-primary">Send message<svg class="i"><use href="#i-arrow"/></svg></button>
             </form>
         </div>
         <div class="contact-map">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9476744766056!2d-73.78731492396942!3d40.71030687139082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c26102cc3c1e5b%3A0xad2c1c47bb32bf80!2s187-14%20Hillside%20Ave%2C%20Jamaica%2C%20NY%2011432!5e0!3m2!1sen!2sus!4v1704000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+            <iframe title="Map to No.1 Halal Kitchen" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9476744766056!2d-73.78731492396942!3d40.71030687139082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c26102cc3c1e5b%3A0xad2c1c47bb32bf80!2s187-14%20Hillside%20Ave%2C%20Jamaica%2C%20NY%2011432!5e0!3m2!1sen!2sus!4v1704000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
         </div>
     </section>
 
     <footer>
         <div class="footer-content">
             <div class="brand">
-                <div class="logo">
-                    <span class="logo-icon">
-                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M50 5 L92 25 L92 60 Q92 85 50 97 Q8 85 8 60 L8 25 Z" fill="#8B1A1A"/>
-                            <path d="M50 10 L87 28 L87 58 Q87 80 50 91 Q13 80 13 58 L13 28 Z" fill="#A52A2A"/>
-                            <text x="50" y="52" text-anchor="middle" fill="#D4A017" font-size="28" font-family="Arial" font-weight="bold">حلال</text>
-                            <rect x="10" y="62" width="80" height="18" rx="2" fill="#D4A017"/>
-                            <text x="50" y="75" text-anchor="middle" fill="#5C1515" font-size="9" font-family="Arial Black" font-weight="bold">HALAL KITCHEN</text>
-                        </svg>
-                    </span>
-                    <span class="logo-text"><span class="red">NO.1</span> HALAL KITCHEN</span>
-                </div>
+                <a href="#home" class="logo">
+                    <svg class="logo-icon"><use href="#logo"/></svg>
+                    <span class="logo-text"><span class="accent">No.1</span> Halal Kitchen</span>
+                </a>
                 <p class="bengali">একটি বাংলাদেশী প্রতিষ্ঠান</p>
                 <p>Zabiha Halal certified Chinese cuisine serving Jamaica, Queens.</p>
             </div>
-            <div class="links"><h4>Quick Links</h4><a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#contact">Contact</a></div>
-            <div class="links"><h4>Popular Items</h4><a href="#menu">General Tso's</a><a href="#menu">Lo Mein</a><a href="#menu">Fried Rice</a></div>
+            <div class="links"><h4>Explore</h4><a href="#about">About</a><a href="#specials">Specials</a><a href="#menu">Menu</a><a href="#contact">Visit</a></div>
+            <div class="links"><h4>Popular</h4><a href="#menu">General Tso's</a><a href="#menu">Lo Mein</a><a href="#menu">Fried Rice</a></div>
             <div class="links"><h4>Contact</h4><a href="tel:7182178888">(718) 217-8888</a><a href="tel:7182179233">(718) 217-9233</a><span>Jamaica, NY 11432</span></div>
         </div>
-        <div class="footer-bottom"><p>© 2025 No.1 Halal Kitchen</p><p>☪️ Zabiha Halal Certified</p></div>
+        <div class="footer-bottom"><p>© <span id="year">2026</span> No.1 Halal Kitchen</p><p>Zabiha Halal Certified</p></div>
     </footer>
 
-    <div class="toast" id="toast"><span id="toastMsg">Success!</span></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"><span id="toastMsg">Success!</span></div>
+
+    <a href="tel:7182178888" class="call-fab" aria-label="Call to order"><svg class="i"><use href="#i-phone"/></svg>Call to order</a>
+
     <script src="js/main.js"></script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script defer src="/_vercel/speed-insights/script.js"></script>
 </body>
-<script defer src="/_vercel/insights/script.js"></script>
-<script defer src="/_vercel/speed-insights/script.js"></script>
 </html>

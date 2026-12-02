@@ -12,19 +12,25 @@ document.addEventListener('DOMContentLoaded', function() {
     const navLinks = document.getElementById('navLinks');
 
     // Navbar scroll effect
-    window.addEventListener('scroll', function() {
-        if (navbar) {
-            navbar.classList.toggle('scrolled', window.scrollY > 50);
-        }
-    });
+    var callFab = document.querySelector('.call-fab');
+    function onScroll() {
+        if (navbar) navbar.classList.toggle('scrolled', window.scrollY > 30);
+        if (callFab) callFab.classList.toggle('show', window.scrollY > window.innerHeight * 0.6);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Footer year
+    var yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
 
     // Mobile menu toggle
     if (mobileMenu) {
         mobileMenu.addEventListener('click', function() {
-            mobileMenu.classList.toggle('active');
-            if (navLinks) {
-                navLinks.classList.toggle('active');
-            }
+            var open = mobileMenu.classList.toggle('active');
+            if (navLinks) navLinks.classList.toggle('active', open);
+            if (navbar) navbar.classList.toggle('open', open);
+            mobileMenu.setAttribute('aria-expanded', open);
         });
     }
 
@@ -33,6 +39,7 @@ document.addEventListener('DOMContentLoaded', function() {
         link.addEventListener('click', function() {
             if (mobileMenu) mobileMenu.classList.remove('active');
             if (navLinks) navLinks.classList.remove('active');
+            if (navbar) navbar.classList.remove('open');
         });
     });
 
@@ -175,8 +182,8 @@ var menuData = {
         { name: "Chicken Wings (4) w/ French Fries", price: "$8.75", desc: "Wings & fries" },
         { name: "Halal Fried Chicken Nuggets (10)", price: "$6.50", desc: "10 pc nuggets" },
         { name: "Halal Beef on Sticks (4)", price: "$8.00", desc: "Beef skewers" },
-        { name: "French Fries", price: "$3.00 / $5.50", desc: "Sm / Lg" },
-        { name: "Sweet Potato Fries", price: "$4.00 / $7.50", desc: "Sm / Lg" }
+        { name: "French Fries", price: "$3.00 / $5.50", desc: "Crispy, lightly salted" },
+        { name: "Sweet Potato Fries", price: "$4.00 / $7.50", desc: "Sweet & crispy" }
     ],
     appetizers: [
         { name: "Halal Vegetable Roll", price: "$1.75", desc: "Crispy veggie roll" },
@@ -324,19 +331,25 @@ function loadMenu(category) {
     if (!grid) return;
 
     var items = menuData[category] || menuData.popular;
-    
+    var showTag = category !== 'popular';
+
     var html = '';
     for (var i = 0; i < items.length; i++) {
         var item = items[i];
-        html += '<div class="menu-item' + (item.popular ? ' popular' : '') + '">';
-        html += '<div>';
-        html += '<h3>' + item.name + '</h3>';
-        html += '<p>' + item.desc + '</p>';
-        html += '</div>';
-        html += '<span class="price">' + item.price + '</span>';
+        var prices = item.price.split(' / ');
+        var priceHtml;
+        if (prices.length === 2) {
+            priceHtml = '<span><small>Sm</small>' + prices[0] + '</span><span><small>Lg</small>' + prices[1] + '</span>';
+        } else {
+            priceHtml = '<span>' + prices[0] + '</span>';
+        }
+        html += '<div class="menu-item" style="animation-delay:' + (i * 25) + 'ms">';
+        html += '<div class="info"><h3>' + item.name + (showTag && item.popular ? '<span class="tag">Popular</span>' : '') + '</h3>';
+        html += '<p>' + item.desc + '</p></div>';
+        html += '<div class="price">' + priceHtml + '</div>';
         html += '</div>';
     }
-    
+
     grid.innerHTML = html;
 }
 
